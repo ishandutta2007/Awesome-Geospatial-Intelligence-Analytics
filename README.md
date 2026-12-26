@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry / Gotham Geospatial](https://palantir.com)**  
-
-  Enterprise operational intelligence platform fusing multi-source satellite imagery, AIS/ADS-B telemetry, and vector maps for defense, supply chain, and crisis response analytics.
-
-
-
-- **[Esri ArcGIS Online & Enterprise](https://esri.com)**  
-
-  Industry-standard cloud and enterprise GIS suite for spatial analytics, 3D mapping, remote sensing workflows, and enterprise location intelligence.
-
-
-
-- **[CARTO](https://carto.com)**  
-
-  Cloud-native location intelligence platform built directly on modern data warehouses (BigQuery, Snowflake, Databricks) for spatial SQL analytics and large-scale map visualization.
-
-
-
-- **[Mapbox](https://mapbox.com)**  
-
-  Developer-centric location data and mapping platform providing vector tiles, global geocoding, navigation SDKs, and high-performance spatial rendering.
-
-
-
-- **[Orbital Insight (Privateer)](https://orbitalinsight.com)**  
-
-  Geospatial analytics platform combining computer vision, SAR/optical satellite imagery, and anonymized mobile/AIS geolocation data to track global economic activity.
-
-
-
-- **[Descartes Labs (EarthDaily)](https://descarteslabs.com)**  
-
-  Cloud-scale planetary data refinery and machine learning platform built to ingest, calibrate, and model petabytes of multi-sensor Earth observation data.
-
-
-
-- **[Planet Insights Platform](https://planet.com)**  
-
-  High-frequency daily satellite monitoring and analytics platform offering analysis-ready planetary variables, change detection, and global Tasking APIs.
-
-
-
-- **[EarthDaily Analytics](https://earthdaily.com)**  
-
-  End-to-end Earth observation and AI analytics platform delivering radiometrically calibrated daily multispectral data for agriculture, ESG, and defense intelligence.
-
-
-
-- **[Satellogic](https://satellogic.com)**  
-
-  Sub-meter resolution Earth observation constellation and cloud analytics platform delivering rapid revisit imagery and automated feature extraction APIs.
-
-
-
-- **[Nearmap](https://nearmap.com)**  
-
-  High-resolution aerial imagery, oblique photography, 3D reality meshes, and AI-derived property/infrastructure attribute layers for urban and insurance analytics.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry / Gotham Geospatial](https://palantir.com)** | Enterprise operational intelligence platform fusing multi-source satellite imagery, AIS/ADS-B telemetry, and vector maps for defense, supply chain, and crisis response analytics. | ~$10,000+ (scoped enterprise pilot; full production contracts $100,000s+/yr) | No public free tier; time-bound 1–3 month enterprise pilot licenses available by sales approval |
+| **[Esri ArcGIS Online & Enterprise](https://esri.com)** | Industry-standard cloud and enterprise GIS suite for spatial analytics, 3D mapping, remote sensing workflows, and enterprise location intelligence. | Annual subscription based on User Types (e.g., Creator, Professional; quote-based) | 21-day free trial (with 30-day grace period post-trial to upgrade and keep maps/data) |
+| **[CARTO](https://carto.com)** | Cloud-native location intelligence platform built directly on modern data warehouses (BigQuery, Snowflake, Databricks) for spatial SQL analytics and large-scale map visualization. | $0 (developer/evaluation) or custom Enterprise tiers (Small, Medium, Strategic) | 30-day free trial for cloud-native spatial analytics and workspace features |
+| **[Mapbox](https://mapbox.com)** | Developer-centric location data and mapping platform providing vector tiles, global geocoding, navigation SDKs, and high-performance spatial rendering. | $5.00 / 1,000 web map loads; $0.75 / 1,000 geocoding requests; $2.00 / 1,000 routing requests | Free forever up to 50,000 web map loads/mo, 25,000 mobile MAUs/mo, 100,000 geocoding/routing requests/mo, 50,000 static images/mo (credit card required) |
+| **[Orbital Insight (Privateer)](https://orbitalinsight.com)** | Geospatial analytics platform combining computer vision, SAR/optical satellite imagery, and anonymized mobile/AIS geolocation data to track global economic activity. | Enterprise quote-only (no public rate card; folded into Privateer Elements/Wayfinder) | No self-serve free tier or trial; custom demo or proof-of-concept via enterprise sales |
+| **[Descartes Labs (EarthDaily)](https://descarteslabs.com)** | Cloud-scale planetary data refinery and machine learning platform built to ingest, calibrate, and model petabytes of multi-sensor Earth observation data. | ~$25,000–$100,000+/yr (custom enterprise contracts based on compute, seats, and data) | No self-serve free tier or trial; custom demo or proof-of-concept via sales |
+| **[Planet Insights Platform](https://planet.com)** | High-frequency daily satellite monitoring and analytics platform offering analysis-ready planetary variables, change detection, and global Tasking APIs. | $1,100/yr (Insights Flex starter tier) | 30-day free trial (no credit card required) with 3,000 monitoring credits, Planet Sandbox sample data, and Sentinel/Landsat access (non-commercial) |
+| **[EarthDaily Analytics](https://earthdaily.com)** | End-to-end Earth observation and AI analytics platform delivering radiometrically calibrated daily multispectral data for agriculture, ESG, and defense intelligence. | Enterprise quote-only (minimum 100 km² AOI for certain push data feeds) | Free open access to EarthPlatform for searching/visualizing open EO datasets and sample imagery; limited API/platform evaluations via sales |
+| **[Satellogic](https://satellogic.com)** | Sub-meter resolution Earth observation constellation and cloud analytics platform delivering rapid revisit imagery and automated feature extraction APIs. | $4/km² (archive, min 4 km²); $8/km² (standard area tasking, min 50 km²); $10/km² (POI tasking, min 25 km²) | Free trial account on Aleph platform with archive search/preview (>7 days old) and watermarked sample downloads |
+| **[Nearmap](https://nearmap.com)** | High-resolution aerial imagery, oblique photography, 3D reality meshes, and AI-derived property/infrastructure attribute layers for urban and insurance analytics. | ~$4,000–$8,500+/yr (entry-level annual subscription, varies by region and coverage) | No self-serve free tier; temporary free trial/evaluation for a specific AOI available upon request via sales |
 
 
 
