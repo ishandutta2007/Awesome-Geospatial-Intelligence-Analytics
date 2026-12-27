@@ -65,7 +65,7 @@ The global **Geospatial Intelligence (GEOINT)** market is valued at **$26.4B–$
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[Leaflet](https://github.com/Leaflet/Leaflet)** <a href="https://github.com/Leaflet/Leaflet/stargazers"><img src="https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight, mobile-friendly open-source JavaScript library for interactive 2D web maps with a vast plugin ecosystem.
