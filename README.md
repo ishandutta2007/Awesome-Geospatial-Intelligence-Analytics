@@ -10,7 +10,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics?style=flat-square&color=blue" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Geospatial-Intelligence-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -65,75 +65,75 @@ The global **Geospatial Intelligence (GEOINT)** market is valued at **$26.4B–$
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Star Count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Leaflet](https://github.com/Leaflet/Leaflet)** <a href="https://github.com/Leaflet/Leaflet/stargazers"><img src="https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Leaflet](https://github.com/Leaflet/Leaflet)** <a href="https://github.com/Leaflet/Leaflet/stargazers"><img src="https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight, mobile-friendly open-source JavaScript library for interactive 2D web maps with a vast plugin ecosystem.
 
-- **[CesiumJS](https://github.com/CesiumGS/cesium)** <a href="https://github.com/CesiumGS/cesium/stargazers"><img src="https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white" alt="GitHub stars"/></a>  
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** <a href="https://github.com/CesiumGS/cesium/stargazers"><img src="https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source JavaScript library for world-class 3D globes and 2D maps supporting 3D Tiles, terrain streaming, and time-dynamic satellite/sensor visualization.
 
-- **[QGIS](https://github.com/qgis/QGIS)** <a href="https://github.com/qgis/QGIS/stargazers"><img src="https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white" alt="GitHub stars"/></a>  
+- **[QGIS](https://github.com/qgis/QGIS)** <a href="https://github.com/qgis/QGIS/stargazers"><img src="https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white" alt="GitHub_Stars"/></a>  
   Premier open-source desktop GIS application for viewing, editing, analyzing, and publishing geospatial vector and raster datasets with an extensive Python plugin ecosystem.
 
-- **[deck.gl](https://github.com/visgl/deck.gl)** <a href="https://github.com/visgl/deck.gl/stargazers"><img src="https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white" alt="GitHub stars"/></a>  
+- **[deck.gl](https://github.com/visgl/deck.gl)** <a href="https://github.com/visgl/deck.gl/stargazers"><img src="https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white" alt="GitHub_Stars"/></a>  
   GPU-powered WebGL2/WebGPU data visualization framework built for high-performance rendering of massive geospatial point clouds, trajectories, and 3D layers.
 
-- **[OpenLayers](https://github.com/openlayers/openlayers)** <a href="https://github.com/openlayers/openlayers/stargazers"><img src="https://img.shields.io/github/stars/openlayers/openlayers?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenLayers](https://github.com/openlayers/openlayers)** <a href="https://github.com/openlayers/openlayers/stargazers"><img src="https://img.shields.io/github/stars/openlayers/openlayers?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance, feature-packed JavaScript library for displaying map data in web browsers across OGC standards, vector tiles, and raster layers.
 
-- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** <a href="https://github.com/maplibre/maplibre-gl-js/stargazers"><img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white" alt="GitHub stars"/></a>  
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** <a href="https://github.com/maplibre/maplibre-gl-js/stargazers"><img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white" alt="GitHub_Stars"/></a>  
   Community-governed, open-source TypeScript library for rendering interactive, hardware-accelerated vector tile maps in web browsers and mobile apps.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** <a href="https://github.com/keplergl/kepler.gl/stargazers"><img src="https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** <a href="https://github.com/keplergl/kepler.gl/stargazers"><img src="https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white" alt="GitHub_Stars"/></a>  
   Data-agnostic, high-performance web application built on deck.gl for exploratory spatial data analysis of large-scale geolocation datasets.
 
-- **[Turf.js](https://github.com/Turfjs/turf)** <a href="https://github.com/Turfjs/turf/stargazers"><img src="https://img.shields.io/github/stars/Turfjs/turf?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Turf.js](https://github.com/Turfjs/turf)** <a href="https://github.com/Turfjs/turf/stargazers"><img src="https://img.shields.io/github/stars/Turfjs/turf?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modular geospatial analysis engine written in JavaScript/TypeScript for advanced spatial operations, buffering, intersections, and GeoJSON processing.
 
-- **[GDAL / OGR](https://github.com/OSGeo/gdal)** <a href="https://github.com/OSGeo/gdal/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GDAL / OGR](https://github.com/OSGeo/gdal)** <a href="https://github.com/OSGeo/gdal/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white" alt="GitHub_Stars"/></a>  
   Foundational open-source translator library for raster and vector geospatial data formats, powering virtually every modern GIS and remote sensing pipeline.
 
-- **[GeoPandas](https://github.com/geopandas/geopandas)** <a href="https://github.com/geopandas/geopandas/stargazers"><img src="https://img.shields.io/github/stars/geopandas/geopandas?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GeoPandas](https://github.com/geopandas/geopandas)** <a href="https://github.com/geopandas/geopandas/stargazers"><img src="https://img.shields.io/github/stars/geopandas/geopandas?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Python library extending pandas datatypes to allow spatial operations on geometric types, built on Shapely, Fiona, and PyProj.
 
-- **[GeoServer](https://github.com/geoserver/geoserver)** <a href="https://github.com/geoserver/geoserver/stargazers"><img src="https://img.shields.io/github/stars/geoserver/geoserver?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GeoServer](https://github.com/geoserver/geoserver)** <a href="https://github.com/geoserver/geoserver/stargazers"><img src="https://img.shields.io/github/stars/geoserver/geoserver?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Java server enabling users to share, process, and edit geospatial data using open OGC standards (WMS, WFS, WCS, WMTS).
 
-- **[TorchGeo](https://github.com/microsoft/torchgeo)** <a href="https://github.com/microsoft/torchgeo/stargazers"><img src="https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TorchGeo](https://github.com/microsoft/torchgeo)** <a href="https://github.com/microsoft/torchgeo/stargazers"><img src="https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white" alt="GitHub_Stars"/></a>  
   PyTorch domain library providing datasets, samplers, transforms, and pre-trained foundation models specifically designed for geospatial and satellite imagery.
 
-- **[SamGeo (Segment Geospatial)](https://github.com/opengeos/segment-geospatial)** <a href="https://github.com/opengeos/segment-geospatial/stargazers"><img src="https://img.shields.io/github/stars/opengeos/segment-geospatial?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SamGeo (Segment Geospatial)](https://github.com/opengeos/segment-geospatial)** <a href="https://github.com/opengeos/segment-geospatial/stargazers"><img src="https://img.shields.io/github/stars/opengeos/segment-geospatial?style=social&color=white" alt="GitHub_Stars"/></a>  
   Python package for segmenting geospatial data and satellite imagery with Meta's Segment Anything Model (SAM) and foundation vision models.
 
-- **[Leafmap](https://github.com/opengeos/leafmap)** <a href="https://github.com/opengeos/leafmap/stargazers"><img src="https://img.shields.io/github/stars/opengeos/leafmap?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Leafmap](https://github.com/opengeos/leafmap)** <a href="https://github.com/opengeos/leafmap/stargazers"><img src="https://img.shields.io/github/stars/opengeos/leafmap?style=social&color=white" alt="GitHub_Stars"/></a>  
   Python package for interactive geospatial analysis and mapping in Jupyter environments with minimal coding.
 
-- **[Rasterio](https://github.com/rasterio/rasterio)** <a href="https://github.com/rasterio/rasterio/stargazers"><img src="https://img.shields.io/github/stars/rasterio/rasterio?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Rasterio](https://github.com/rasterio/rasterio)** <a href="https://github.com/rasterio/rasterio/stargazers"><img src="https://img.shields.io/github/stars/rasterio/rasterio?style=social&color=white" alt="GitHub_Stars"/></a>  
   Pythonic interface to GDAL for reading, writing, reprojecting, and analyzing Cloud-Optimized GeoTIFFs (COGs) and multi-band satellite imagery.
 
-- **[Apache Sedona (GeoSpark)](https://github.com/apache/sedona)** <a href="https://github.com/apache/sedona/stargazers"><img src="https://img.shields.io/github/stars/apache/sedona?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Sedona (GeoSpark)](https://github.com/apache/sedona)** <a href="https://github.com/apache/sedona/stargazers"><img src="https://img.shields.io/github/stars/apache/sedona?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cluster computing framework extending Apache Spark and Flink with distributed spatial SQL, spatial joins, and out-of-core raster/vector analytics at petabyte scale.
 
-- **[PostGIS](https://github.com/postgis/postgis)** <a href="https://github.com/postgis/postgis/stargazers"><img src="https://img.shields.io/github/stars/postgis/postgis?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PostGIS](https://github.com/postgis/postgis)** <a href="https://github.com/postgis/postgis/stargazers"><img src="https://img.shields.io/github/stars/postgis/postgis?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard spatial database extender for PostgreSQL adding support for geographic objects, spatial indexing (GiST/SP-GiST), and hundreds of location SQL functions.
 
-- **[PROJ](https://github.com/OSGeo/proj.4)** <a href="https://github.com/OSGeo/proj.4/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/proj.4?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PROJ](https://github.com/OSGeo/proj.4)** <a href="https://github.com/OSGeo/proj.4/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/proj.4?style=social&color=white" alt="GitHub_Stars"/></a>  
   Generic coordinate transformation software that transforms geospatial coordinates from one coordinate reference system (CRS) to another.
 
-- **[TiTiler](https://github.com/developmentseed/titiler)** <a href="https://github.com/developmentseed/titiler/stargazers"><img src="https://img.shields.io/github/stars/developmentseed/titiler?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TiTiler](https://github.com/developmentseed/titiler)** <a href="https://github.com/developmentseed/titiler/stargazers"><img src="https://img.shields.io/github/stars/developmentseed/titiler?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern, lightweight dynamic tile server built on FastAPI and Rasterio/GDAL for Cloud-Optimized GeoTIFFs (COGs), STAC items, and mosaicJSONs.
 
-- **[GRASS GIS](https://github.com/OSGeo/grass)** <a href="https://github.com/OSGeo/grass/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GRASS GIS](https://github.com/OSGeo/grass)** <a href="https://github.com/OSGeo/grass/stargazers"><img src="https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white" alt="GitHub_Stars"/></a>  
   Powerful open-source GIS suite for geospatial data management, image processing, spatial modeling, and terrain/hydrological analysis.
 
-- **[DuckDB Spatial](https://github.com/duckdb/duckdb-spatial)** <a href="https://github.com/duckdb/duckdb-spatial/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb-spatial?style=social&color=white" alt="GitHub stars"/></a>  
+- **[DuckDB Spatial](https://github.com/duckdb/duckdb-spatial)** <a href="https://github.com/duckdb/duckdb-spatial/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb-spatial?style=social&color=white" alt="GitHub_Stars"/></a>  
   Geospatial extension for DuckDB enabling blazing-fast in-process spatial SQL analytics over GeoParquet, Shapefiles, and FlatGeobuf.
 
-- **[OpenDataCube (ODC)](https://github.com/opendatacube/datacube-core)** <a href="https://github.com/opendatacube/datacube-core/stargazers"><img src="https://img.shields.io/github/stars/opendatacube/datacube-core?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenDataCube (ODC)](https://github.com/opendatacube/datacube-core)** <a href="https://github.com/opendatacube/datacube-core/stargazers"><img src="https://img.shields.io/github/stars/opendatacube/datacube-core?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source geospatial data management and analysis software suite built to index and perform time-series analytics over multi-dimensional satellite archives.
 
-- **[pgstac](https://github.com/stac-utils/pgstac)** <a href="https://github.com/stac-utils/pgstac/stargazers"><img src="https://img.shields.io/github/stars/stac-utils/pgstac?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pgstac](https://github.com/stac-utils/pgstac)** <a href="https://github.com/stac-utils/pgstac/stargazers"><img src="https://img.shields.io/github/stars/stac-utils/pgstac?style=social&color=white" alt="GitHub_Stars"/></a>  
   PostgreSQL schema and functions implementing the SpatioTemporal Asset Catalog (STAC) specification for indexing and querying Earth observation imagery.
 
 > 💡 **Frameworks for building custom systems**: Combine **PostGIS**, **DuckDB Spatial**, or **Apache Sedona** (spatial storage & distributed SQL) with **pgstac + TiTiler** (cloud-native satellite imagery catalog & dynamic tiling), **TorchGeo / SamGeo** (geospatial AI), and **MapLibre GL JS** or **CesiumJS + deck.gl** for a full-stack open-source GEOINT platform.
